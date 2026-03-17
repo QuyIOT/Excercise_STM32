@@ -1,0 +1,12 @@
+01_3.11.2025_rtos_task\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/list.c
+01_3.11.2025_rtos_task\list.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+01_3.11.2025_rtos_task\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+01_3.11.2025_rtos_task\list.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+01_3.11.2025_rtos_task\list.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+01_3.11.2025_rtos_task\list.o: ../Core/Inc/FreeRTOSConfig.h
+01_3.11.2025_rtos_task\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+01_3.11.2025_rtos_task\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+01_3.11.2025_rtos_task\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+01_3.11.2025_rtos_task\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3/portmacro.h
+01_3.11.2025_rtos_task\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+01_3.11.2025_rtos_task\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h

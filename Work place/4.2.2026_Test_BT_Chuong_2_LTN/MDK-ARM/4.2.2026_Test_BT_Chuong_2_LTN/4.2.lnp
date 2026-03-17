@@ -1,0 +1,23 @@
+--cpu Cortex-M3
+"4.2.2026_test_bt_chuong_2_ltn\startup_stm32f103xb.o"
+"4.2.2026_test_bt_chuong_2_ltn\main.o"
+"4.2.2026_test_bt_chuong_2_ltn\stm32f1xx_it.o"
+"4.2.2026_test_bt_chuong_2_ltn\stm32f1xx_hal_msp.o"
+"4.2.2026_test_bt_chuong_2_ltn\stm32f1xx_hal_gpio_ex.o"
+"4.2.2026_test_bt_chuong_2_ltn\stm32f1xx_hal_tim.o"
+"4.2.2026_test_bt_chuong_2_ltn\stm32f1xx_hal_tim_ex.o"
+"4.2.2026_test_bt_chuong_2_ltn\stm32f1xx_hal.o"
+"4.2.2026_test_bt_chuong_2_ltn\stm32f1xx_hal_rcc.o"
+"4.2.2026_test_bt_chuong_2_ltn\stm32f1xx_hal_rcc_ex.o"
+"4.2.2026_test_bt_chuong_2_ltn\stm32f1xx_hal_gpio.o"
+"4.2.2026_test_bt_chuong_2_ltn\stm32f1xx_hal_dma.o"
+"4.2.2026_test_bt_chuong_2_ltn\stm32f1xx_hal_cortex.o"
+"4.2.2026_test_bt_chuong_2_ltn\stm32f1xx_hal_pwr.o"
+"4.2.2026_test_bt_chuong_2_ltn\stm32f1xx_hal_flash.o"
+"4.2.2026_test_bt_chuong_2_ltn\stm32f1xx_hal_flash_ex.o"
+"4.2.2026_test_bt_chuong_2_ltn\stm32f1xx_hal_exti.o"
+"4.2.2026_test_bt_chuong_2_ltn\system_stm32f1xx.o"
+--strict --scatter "4.2.2026_Test_BT_Chuong_2_LTN\4.2.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "4.2.map" -o 4.2.2026_Test_BT_Chuong_2_LTN\4.2.2026_Test_BT_Chuong_2_LTN

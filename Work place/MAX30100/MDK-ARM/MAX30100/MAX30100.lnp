@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"max30100\startup_stm32f103xb.o"
+"max30100\main.o"
+"max30100\stm32f1xx_it.o"
+"max30100\stm32f1xx_hal_msp.o"
+"max30100\stm32f1xx_hal_gpio_ex.o"
+"max30100\stm32f1xx_hal_i2c.o"
+"max30100\stm32f1xx_hal.o"
+"max30100\stm32f1xx_hal_rcc.o"
+"max30100\stm32f1xx_hal_rcc_ex.o"
+"max30100\stm32f1xx_hal_gpio.o"
+"max30100\stm32f1xx_hal_dma.o"
+"max30100\stm32f1xx_hal_cortex.o"
+"max30100\stm32f1xx_hal_pwr.o"
+"max30100\stm32f1xx_hal_flash.o"
+"max30100\stm32f1xx_hal_flash_ex.o"
+"max30100\stm32f1xx_hal_exti.o"
+"max30100\stm32f1xx_hal_tim.o"
+"max30100\stm32f1xx_hal_tim_ex.o"
+"max30100\system_stm32f1xx.o"
+"max30100\max30100.o"
+--strict --scatter "MAX30100\MAX30100.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "MAX30100.map" -o MAX30100\MAX30100.axf

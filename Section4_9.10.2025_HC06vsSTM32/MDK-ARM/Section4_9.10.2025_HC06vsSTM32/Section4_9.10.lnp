@@ -1,0 +1,24 @@
+--cpu Cortex-M3
+"section4_9.10.2025_hc06vsstm32\startup_stm32f103xb.o"
+"section4_9.10.2025_hc06vsstm32\main.o"
+"section4_9.10.2025_hc06vsstm32\stm32f1xx_it.o"
+"section4_9.10.2025_hc06vsstm32\stm32f1xx_hal_msp.o"
+"section4_9.10.2025_hc06vsstm32\stm32f1xx_hal_gpio_ex.o"
+"section4_9.10.2025_hc06vsstm32\stm32f1xx_hal_tim.o"
+"section4_9.10.2025_hc06vsstm32\stm32f1xx_hal_tim_ex.o"
+"section4_9.10.2025_hc06vsstm32\stm32f1xx_hal_uart.o"
+"section4_9.10.2025_hc06vsstm32\stm32f1xx_hal.o"
+"section4_9.10.2025_hc06vsstm32\stm32f1xx_hal_rcc.o"
+"section4_9.10.2025_hc06vsstm32\stm32f1xx_hal_rcc_ex.o"
+"section4_9.10.2025_hc06vsstm32\stm32f1xx_hal_gpio.o"
+"section4_9.10.2025_hc06vsstm32\stm32f1xx_hal_dma.o"
+"section4_9.10.2025_hc06vsstm32\stm32f1xx_hal_cortex.o"
+"section4_9.10.2025_hc06vsstm32\stm32f1xx_hal_pwr.o"
+"section4_9.10.2025_hc06vsstm32\stm32f1xx_hal_flash.o"
+"section4_9.10.2025_hc06vsstm32\stm32f1xx_hal_flash_ex.o"
+"section4_9.10.2025_hc06vsstm32\stm32f1xx_hal_exti.o"
+"section4_9.10.2025_hc06vsstm32\system_stm32f1xx.o"
+--strict --scatter "Section4_9.10.2025_HC06vsSTM32\Section4_9.10.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Section4_9.10.map" -o Section4_9.10.2025_HC06vsSTM32\Section4_9.10.2025_HC06vsSTM32

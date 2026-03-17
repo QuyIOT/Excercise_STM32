@@ -1,0 +1,1 @@
+section6_10.10.2025_controlmotorusehc06\startup_stm32f103xb.o: startup_stm32f103xb.s

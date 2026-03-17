@@ -1,0 +1,23 @@
+--cpu Cortex-M3
+"section1_7.10.2025_blinkled\startup_stm32f103xb.o"
+"section1_7.10.2025_blinkled\main.o"
+"section1_7.10.2025_blinkled\stm32f1xx_it.o"
+"section1_7.10.2025_blinkled\stm32f1xx_hal_msp.o"
+"section1_7.10.2025_blinkled\stm32f1xx_hal_gpio_ex.o"
+"section1_7.10.2025_blinkled\stm32f1xx_hal_tim.o"
+"section1_7.10.2025_blinkled\stm32f1xx_hal_tim_ex.o"
+"section1_7.10.2025_blinkled\stm32f1xx_hal.o"
+"section1_7.10.2025_blinkled\stm32f1xx_hal_rcc.o"
+"section1_7.10.2025_blinkled\stm32f1xx_hal_rcc_ex.o"
+"section1_7.10.2025_blinkled\stm32f1xx_hal_gpio.o"
+"section1_7.10.2025_blinkled\stm32f1xx_hal_dma.o"
+"section1_7.10.2025_blinkled\stm32f1xx_hal_cortex.o"
+"section1_7.10.2025_blinkled\stm32f1xx_hal_pwr.o"
+"section1_7.10.2025_blinkled\stm32f1xx_hal_flash.o"
+"section1_7.10.2025_blinkled\stm32f1xx_hal_flash_ex.o"
+"section1_7.10.2025_blinkled\stm32f1xx_hal_exti.o"
+"section1_7.10.2025_blinkled\system_stm32f1xx.o"
+--strict --scatter "Section1_7.10.2025_BlinkLed\Section1_7.10.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Section1_7.10.map" -o Section1_7.10.2025_BlinkLed\Section1_7.10.2025_BlinkLed

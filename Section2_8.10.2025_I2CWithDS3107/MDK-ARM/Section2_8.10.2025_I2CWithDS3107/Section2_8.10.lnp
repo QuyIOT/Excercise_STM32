@@ -1,0 +1,24 @@
+--cpu Cortex-M3
+"section2_8.10.2025_i2cwithds3107\startup_stm32f103xb.o"
+"section2_8.10.2025_i2cwithds3107\main.o"
+"section2_8.10.2025_i2cwithds3107\stm32f1xx_it.o"
+"section2_8.10.2025_i2cwithds3107\stm32f1xx_hal_msp.o"
+"section2_8.10.2025_i2cwithds3107\stm32f1xx_hal_gpio_ex.o"
+"section2_8.10.2025_i2cwithds3107\stm32f1xx_hal_i2c.o"
+"section2_8.10.2025_i2cwithds3107\stm32f1xx_hal.o"
+"section2_8.10.2025_i2cwithds3107\stm32f1xx_hal_rcc.o"
+"section2_8.10.2025_i2cwithds3107\stm32f1xx_hal_rcc_ex.o"
+"section2_8.10.2025_i2cwithds3107\stm32f1xx_hal_gpio.o"
+"section2_8.10.2025_i2cwithds3107\stm32f1xx_hal_dma.o"
+"section2_8.10.2025_i2cwithds3107\stm32f1xx_hal_cortex.o"
+"section2_8.10.2025_i2cwithds3107\stm32f1xx_hal_pwr.o"
+"section2_8.10.2025_i2cwithds3107\stm32f1xx_hal_flash.o"
+"section2_8.10.2025_i2cwithds3107\stm32f1xx_hal_flash_ex.o"
+"section2_8.10.2025_i2cwithds3107\stm32f1xx_hal_exti.o"
+"section2_8.10.2025_i2cwithds3107\stm32f1xx_hal_tim.o"
+"section2_8.10.2025_i2cwithds3107\stm32f1xx_hal_tim_ex.o"
+"section2_8.10.2025_i2cwithds3107\system_stm32f1xx.o"
+--strict --scatter "Section2_8.10.2025_I2CWithDS3107\Section2_8.10.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Section2_8.10.map" -o Section2_8.10.2025_I2CWithDS3107\Section2_8.10.2025_I2CWithDS3107

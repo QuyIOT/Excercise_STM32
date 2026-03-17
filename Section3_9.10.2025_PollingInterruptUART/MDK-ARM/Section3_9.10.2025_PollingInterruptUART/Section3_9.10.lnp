@@ -1,0 +1,24 @@
+--cpu Cortex-M3
+"section3_9.10.2025_pollinginterruptuart\startup_stm32f103xb.o"
+"section3_9.10.2025_pollinginterruptuart\main.o"
+"section3_9.10.2025_pollinginterruptuart\stm32f1xx_it.o"
+"section3_9.10.2025_pollinginterruptuart\stm32f1xx_hal_msp.o"
+"section3_9.10.2025_pollinginterruptuart\stm32f1xx_hal_gpio_ex.o"
+"section3_9.10.2025_pollinginterruptuart\stm32f1xx_hal_tim.o"
+"section3_9.10.2025_pollinginterruptuart\stm32f1xx_hal_tim_ex.o"
+"section3_9.10.2025_pollinginterruptuart\stm32f1xx_hal_uart.o"
+"section3_9.10.2025_pollinginterruptuart\stm32f1xx_hal.o"
+"section3_9.10.2025_pollinginterruptuart\stm32f1xx_hal_rcc.o"
+"section3_9.10.2025_pollinginterruptuart\stm32f1xx_hal_rcc_ex.o"
+"section3_9.10.2025_pollinginterruptuart\stm32f1xx_hal_gpio.o"
+"section3_9.10.2025_pollinginterruptuart\stm32f1xx_hal_dma.o"
+"section3_9.10.2025_pollinginterruptuart\stm32f1xx_hal_cortex.o"
+"section3_9.10.2025_pollinginterruptuart\stm32f1xx_hal_pwr.o"
+"section3_9.10.2025_pollinginterruptuart\stm32f1xx_hal_flash.o"
+"section3_9.10.2025_pollinginterruptuart\stm32f1xx_hal_flash_ex.o"
+"section3_9.10.2025_pollinginterruptuart\stm32f1xx_hal_exti.o"
+"section3_9.10.2025_pollinginterruptuart\system_stm32f1xx.o"
+--strict --scatter "Section3_9.10.2025_PollingInterruptUART\Section3_9.10.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Section3_9.10.map" -o Section3_9.10.2025_PollingInterruptUART\Section3_9.10.2025_PollingInterruptUART

@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"section9_13.10.2025_dht11sensor\startup_stm32f103xb.o"
+"section9_13.10.2025_dht11sensor\main.o"
+"section9_13.10.2025_dht11sensor\stm32f1xx_it.o"
+"section9_13.10.2025_dht11sensor\stm32f1xx_hal_msp.o"
+"section9_13.10.2025_dht11sensor\stm32f1xx_hal_gpio_ex.o"
+"section9_13.10.2025_dht11sensor\stm32f1xx_hal_tim.o"
+"section9_13.10.2025_dht11sensor\stm32f1xx_hal_tim_ex.o"
+"section9_13.10.2025_dht11sensor\stm32f1xx_hal.o"
+"section9_13.10.2025_dht11sensor\stm32f1xx_hal_rcc.o"
+"section9_13.10.2025_dht11sensor\stm32f1xx_hal_rcc_ex.o"
+"section9_13.10.2025_dht11sensor\stm32f1xx_hal_gpio.o"
+"section9_13.10.2025_dht11sensor\stm32f1xx_hal_dma.o"
+"section9_13.10.2025_dht11sensor\stm32f1xx_hal_cortex.o"
+"section9_13.10.2025_dht11sensor\stm32f1xx_hal_pwr.o"
+"section9_13.10.2025_dht11sensor\stm32f1xx_hal_flash.o"
+"section9_13.10.2025_dht11sensor\stm32f1xx_hal_flash_ex.o"
+"section9_13.10.2025_dht11sensor\stm32f1xx_hal_exti.o"
+"section9_13.10.2025_dht11sensor\system_stm32f1xx.o"
+"section9_13.10.2025_dht11sensor\delay.o"
+"section9_13.10.2025_dht11sensor\dht11.o"
+--strict --scatter "Section9_13.10.2025_DHT11Sensor\Section9_13.10.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Section9_13.10.map" -o Section9_13.10.2025_DHT11Sensor\Section9_13.10.2025_DHT11Sensor

@@ -1,0 +1,28 @@
+--cpu Cortex-M3
+"thuc_tap_ngoai_truong\startup_stm32f103xb.o"
+"thuc_tap_ngoai_truong\main.o"
+"thuc_tap_ngoai_truong\stm32f1xx_it.o"
+"thuc_tap_ngoai_truong\stm32f1xx_hal_msp.o"
+"thuc_tap_ngoai_truong\stm32f1xx_hal_gpio_ex.o"
+"thuc_tap_ngoai_truong\stm32f1xx_hal_adc.o"
+"thuc_tap_ngoai_truong\stm32f1xx_hal_adc_ex.o"
+"thuc_tap_ngoai_truong\stm32f1xx_hal.o"
+"thuc_tap_ngoai_truong\stm32f1xx_hal_rcc.o"
+"thuc_tap_ngoai_truong\stm32f1xx_hal_rcc_ex.o"
+"thuc_tap_ngoai_truong\stm32f1xx_hal_gpio.o"
+"thuc_tap_ngoai_truong\stm32f1xx_hal_dma.o"
+"thuc_tap_ngoai_truong\stm32f1xx_hal_cortex.o"
+"thuc_tap_ngoai_truong\stm32f1xx_hal_pwr.o"
+"thuc_tap_ngoai_truong\stm32f1xx_hal_flash.o"
+"thuc_tap_ngoai_truong\stm32f1xx_hal_flash_ex.o"
+"thuc_tap_ngoai_truong\stm32f1xx_hal_exti.o"
+"thuc_tap_ngoai_truong\stm32f1xx_hal_spi.o"
+"thuc_tap_ngoai_truong\stm32f1xx_hal_tim.o"
+"thuc_tap_ngoai_truong\stm32f1xx_hal_tim_ex.o"
+"thuc_tap_ngoai_truong\system_stm32f1xx.o"
+"thuc_tap_ngoai_truong\lora.o"
+"thuc_tap_ngoai_truong\dht.o"
+--strict --scatter "Thuc_tap_ngoai_truong\Thuc_tap_ngoai_truong.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Thuc_tap_ngoai_truong.map" -o Thuc_tap_ngoai_truong\Thuc_tap_ngoai_truong.axf

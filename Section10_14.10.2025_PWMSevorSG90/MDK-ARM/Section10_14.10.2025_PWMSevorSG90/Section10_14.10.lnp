@@ -1,0 +1,23 @@
+--cpu Cortex-M3
+"section10_14.10.2025_pwmsevorsg90\startup_stm32f103xb.o"
+"section10_14.10.2025_pwmsevorsg90\main.o"
+"section10_14.10.2025_pwmsevorsg90\stm32f1xx_it.o"
+"section10_14.10.2025_pwmsevorsg90\stm32f1xx_hal_msp.o"
+"section10_14.10.2025_pwmsevorsg90\stm32f1xx_hal_gpio_ex.o"
+"section10_14.10.2025_pwmsevorsg90\stm32f1xx_hal_tim.o"
+"section10_14.10.2025_pwmsevorsg90\stm32f1xx_hal_tim_ex.o"
+"section10_14.10.2025_pwmsevorsg90\stm32f1xx_hal.o"
+"section10_14.10.2025_pwmsevorsg90\stm32f1xx_hal_rcc.o"
+"section10_14.10.2025_pwmsevorsg90\stm32f1xx_hal_rcc_ex.o"
+"section10_14.10.2025_pwmsevorsg90\stm32f1xx_hal_gpio.o"
+"section10_14.10.2025_pwmsevorsg90\stm32f1xx_hal_dma.o"
+"section10_14.10.2025_pwmsevorsg90\stm32f1xx_hal_cortex.o"
+"section10_14.10.2025_pwmsevorsg90\stm32f1xx_hal_pwr.o"
+"section10_14.10.2025_pwmsevorsg90\stm32f1xx_hal_flash.o"
+"section10_14.10.2025_pwmsevorsg90\stm32f1xx_hal_flash_ex.o"
+"section10_14.10.2025_pwmsevorsg90\stm32f1xx_hal_exti.o"
+"section10_14.10.2025_pwmsevorsg90\system_stm32f1xx.o"
+--strict --scatter "Section10_14.10.2025_PWMSevorSG90\Section10_14.10.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Section10_14.10.map" -o Section10_14.10.2025_PWMSevorSG90\Section10_14.10.2025_PWMSevorSG90

@@ -1,0 +1,27 @@
+--cpu Cortex-M3
+"21.2.2026_mpptcontroler\startup_stm32f103x6.o"
+"21.2.2026_mpptcontroler\main.o"
+"21.2.2026_mpptcontroler\stm32f1xx_it.o"
+"21.2.2026_mpptcontroler\stm32f1xx_hal_msp.o"
+"21.2.2026_mpptcontroler\stm32f1xx_hal_gpio_ex.o"
+"21.2.2026_mpptcontroler\stm32f1xx_hal_adc.o"
+"21.2.2026_mpptcontroler\stm32f1xx_hal_adc_ex.o"
+"21.2.2026_mpptcontroler\stm32f1xx_hal.o"
+"21.2.2026_mpptcontroler\stm32f1xx_hal_rcc.o"
+"21.2.2026_mpptcontroler\stm32f1xx_hal_rcc_ex.o"
+"21.2.2026_mpptcontroler\stm32f1xx_hal_gpio.o"
+"21.2.2026_mpptcontroler\stm32f1xx_hal_dma.o"
+"21.2.2026_mpptcontroler\stm32f1xx_hal_cortex.o"
+"21.2.2026_mpptcontroler\stm32f1xx_hal_pwr.o"
+"21.2.2026_mpptcontroler\stm32f1xx_hal_flash.o"
+"21.2.2026_mpptcontroler\stm32f1xx_hal_flash_ex.o"
+"21.2.2026_mpptcontroler\stm32f1xx_hal_exti.o"
+"21.2.2026_mpptcontroler\stm32f1xx_hal_i2c.o"
+"21.2.2026_mpptcontroler\stm32f1xx_hal_tim.o"
+"21.2.2026_mpptcontroler\stm32f1xx_hal_tim_ex.o"
+"21.2.2026_mpptcontroler\system_stm32f1xx.o"
+"21.2.2026_mpptcontroler\anglas_ina226.o"
+--strict --scatter "21.2.2026_MpptControler\21.2.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "21.2.map" -o 21.2.2026_MpptControler\21.2.2026_MpptControler

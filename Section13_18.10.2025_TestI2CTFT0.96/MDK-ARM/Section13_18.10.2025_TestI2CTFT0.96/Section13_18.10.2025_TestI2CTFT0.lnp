@@ -1,0 +1,26 @@
+--cpu Cortex-M3
+"section13_18.10.2025_testi2ctft0.96\startup_stm32f103xb.o"
+"section13_18.10.2025_testi2ctft0.96\main.o"
+"section13_18.10.2025_testi2ctft0.96\stm32f1xx_it.o"
+"section13_18.10.2025_testi2ctft0.96\stm32f1xx_hal_msp.o"
+"section13_18.10.2025_testi2ctft0.96\stm32f1xx_hal_gpio_ex.o"
+"section13_18.10.2025_testi2ctft0.96\stm32f1xx_hal_i2c.o"
+"section13_18.10.2025_testi2ctft0.96\stm32f1xx_hal.o"
+"section13_18.10.2025_testi2ctft0.96\stm32f1xx_hal_rcc.o"
+"section13_18.10.2025_testi2ctft0.96\stm32f1xx_hal_rcc_ex.o"
+"section13_18.10.2025_testi2ctft0.96\stm32f1xx_hal_gpio.o"
+"section13_18.10.2025_testi2ctft0.96\stm32f1xx_hal_dma.o"
+"section13_18.10.2025_testi2ctft0.96\stm32f1xx_hal_cortex.o"
+"section13_18.10.2025_testi2ctft0.96\stm32f1xx_hal_pwr.o"
+"section13_18.10.2025_testi2ctft0.96\stm32f1xx_hal_flash.o"
+"section13_18.10.2025_testi2ctft0.96\stm32f1xx_hal_flash_ex.o"
+"section13_18.10.2025_testi2ctft0.96\stm32f1xx_hal_exti.o"
+"section13_18.10.2025_testi2ctft0.96\stm32f1xx_hal_tim.o"
+"section13_18.10.2025_testi2ctft0.96\stm32f1xx_hal_tim_ex.o"
+"section13_18.10.2025_testi2ctft0.96\system_stm32f1xx.o"
+"section13_18.10.2025_testi2ctft0.96\ssd1306.o"
+"section13_18.10.2025_testi2ctft0.96\fonts.o"
+--strict --scatter "Section13_18.10.2025_TestI2CTFT0.96\Section13_18.10.2025_TestI2CTFT0.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Section13_18.10.2025_TestI2CTFT0.map" -o Section13_18.10.2025_TestI2CTFT0.96\Section13_18.10.2025_TestI2CTFT0.96

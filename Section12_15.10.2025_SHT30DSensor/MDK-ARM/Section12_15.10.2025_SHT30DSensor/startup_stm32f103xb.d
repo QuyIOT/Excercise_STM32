@@ -1,0 +1,1 @@
+section12_15.10.2025_sht30dsensor\startup_stm32f103xb.o: startup_stm32f103xb.s

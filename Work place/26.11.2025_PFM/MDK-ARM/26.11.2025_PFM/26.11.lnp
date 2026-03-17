@@ -1,0 +1,23 @@
+--cpu Cortex-M3
+"26.11.2025_pfm\startup_stm32f103xb.o"
+"26.11.2025_pfm\main.o"
+"26.11.2025_pfm\stm32f1xx_it.o"
+"26.11.2025_pfm\stm32f1xx_hal_msp.o"
+"26.11.2025_pfm\stm32f1xx_hal_gpio_ex.o"
+"26.11.2025_pfm\stm32f1xx_hal_tim.o"
+"26.11.2025_pfm\stm32f1xx_hal_tim_ex.o"
+"26.11.2025_pfm\stm32f1xx_hal.o"
+"26.11.2025_pfm\stm32f1xx_hal_rcc.o"
+"26.11.2025_pfm\stm32f1xx_hal_rcc_ex.o"
+"26.11.2025_pfm\stm32f1xx_hal_gpio.o"
+"26.11.2025_pfm\stm32f1xx_hal_dma.o"
+"26.11.2025_pfm\stm32f1xx_hal_cortex.o"
+"26.11.2025_pfm\stm32f1xx_hal_pwr.o"
+"26.11.2025_pfm\stm32f1xx_hal_flash.o"
+"26.11.2025_pfm\stm32f1xx_hal_flash_ex.o"
+"26.11.2025_pfm\stm32f1xx_hal_exti.o"
+"26.11.2025_pfm\system_stm32f1xx.o"
+--strict --scatter "26.11.2025_PFM\26.11.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "26.11.map" -o 26.11.2025_PFM\26.11.2025_PFM

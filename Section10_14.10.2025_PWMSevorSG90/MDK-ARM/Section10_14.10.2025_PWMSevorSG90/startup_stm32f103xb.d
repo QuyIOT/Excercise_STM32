@@ -1,0 +1,1 @@
+section10_14.10.2025_pwmsevorsg90\startup_stm32f103xb.o: startup_stm32f103xb.s

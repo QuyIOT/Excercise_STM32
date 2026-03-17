@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"14.3.2026_testmodulelora\startup_stm32f103xb.o"
+"14.3.2026_testmodulelora\main.o"
+"14.3.2026_testmodulelora\stm32f1xx_it.o"
+"14.3.2026_testmodulelora\stm32f1xx_hal_msp.o"
+"14.3.2026_testmodulelora\stm32f1xx_hal_gpio_ex.o"
+"14.3.2026_testmodulelora\stm32f1xx_hal_spi.o"
+"14.3.2026_testmodulelora\stm32f1xx_hal.o"
+"14.3.2026_testmodulelora\stm32f1xx_hal_rcc.o"
+"14.3.2026_testmodulelora\stm32f1xx_hal_rcc_ex.o"
+"14.3.2026_testmodulelora\stm32f1xx_hal_gpio.o"
+"14.3.2026_testmodulelora\stm32f1xx_hal_dma.o"
+"14.3.2026_testmodulelora\stm32f1xx_hal_cortex.o"
+"14.3.2026_testmodulelora\stm32f1xx_hal_pwr.o"
+"14.3.2026_testmodulelora\stm32f1xx_hal_flash.o"
+"14.3.2026_testmodulelora\stm32f1xx_hal_flash_ex.o"
+"14.3.2026_testmodulelora\stm32f1xx_hal_exti.o"
+"14.3.2026_testmodulelora\stm32f1xx_hal_tim.o"
+"14.3.2026_testmodulelora\stm32f1xx_hal_tim_ex.o"
+"14.3.2026_testmodulelora\system_stm32f1xx.o"
+"14.3.2026_testmodulelora\lora.o"
+--strict --scatter "14.3.2026_TestModuleLora\14.3.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "14.3.map" -o 14.3.2026_TestModuleLora\14.3.2026_TestModuleLora

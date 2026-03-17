@@ -1,0 +1,24 @@
+--cpu Cortex-M3
+"section7_11.10.2025_lcdmonitor\startup_stm32f103xb.o"
+"section7_11.10.2025_lcdmonitor\main.o"
+"section7_11.10.2025_lcdmonitor\stm32f1xx_it.o"
+"section7_11.10.2025_lcdmonitor\stm32f1xx_hal_msp.o"
+"section7_11.10.2025_lcdmonitor\stm32f1xx_hal_gpio_ex.o"
+"section7_11.10.2025_lcdmonitor\stm32f1xx_hal_tim.o"
+"section7_11.10.2025_lcdmonitor\stm32f1xx_hal_tim_ex.o"
+"section7_11.10.2025_lcdmonitor\stm32f1xx_hal.o"
+"section7_11.10.2025_lcdmonitor\stm32f1xx_hal_rcc.o"
+"section7_11.10.2025_lcdmonitor\stm32f1xx_hal_rcc_ex.o"
+"section7_11.10.2025_lcdmonitor\stm32f1xx_hal_gpio.o"
+"section7_11.10.2025_lcdmonitor\stm32f1xx_hal_dma.o"
+"section7_11.10.2025_lcdmonitor\stm32f1xx_hal_cortex.o"
+"section7_11.10.2025_lcdmonitor\stm32f1xx_hal_pwr.o"
+"section7_11.10.2025_lcdmonitor\stm32f1xx_hal_flash.o"
+"section7_11.10.2025_lcdmonitor\stm32f1xx_hal_flash_ex.o"
+"section7_11.10.2025_lcdmonitor\stm32f1xx_hal_exti.o"
+"section7_11.10.2025_lcdmonitor\system_stm32f1xx.o"
+"section7_11.10.2025_lcdmonitor\lcd_8bits.o"
+--strict --scatter "Section7_11.10.2025_LCDMonitor\Section7_11.10.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Section7_11.10.map" -o Section7_11.10.2025_LCDMonitor\Section7_11.10.2025_LCDMonitor

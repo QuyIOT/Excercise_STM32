@@ -1,0 +1,24 @@
+--cpu Cortex-M3
+"section8_13.10.2025_delayusetimer\startup_stm32f103xb.o"
+"section8_13.10.2025_delayusetimer\main.o"
+"section8_13.10.2025_delayusetimer\stm32f1xx_it.o"
+"section8_13.10.2025_delayusetimer\stm32f1xx_hal_msp.o"
+"section8_13.10.2025_delayusetimer\stm32f1xx_hal_gpio_ex.o"
+"section8_13.10.2025_delayusetimer\stm32f1xx_hal_tim.o"
+"section8_13.10.2025_delayusetimer\stm32f1xx_hal_tim_ex.o"
+"section8_13.10.2025_delayusetimer\stm32f1xx_hal.o"
+"section8_13.10.2025_delayusetimer\stm32f1xx_hal_rcc.o"
+"section8_13.10.2025_delayusetimer\stm32f1xx_hal_rcc_ex.o"
+"section8_13.10.2025_delayusetimer\stm32f1xx_hal_gpio.o"
+"section8_13.10.2025_delayusetimer\stm32f1xx_hal_dma.o"
+"section8_13.10.2025_delayusetimer\stm32f1xx_hal_cortex.o"
+"section8_13.10.2025_delayusetimer\stm32f1xx_hal_pwr.o"
+"section8_13.10.2025_delayusetimer\stm32f1xx_hal_flash.o"
+"section8_13.10.2025_delayusetimer\stm32f1xx_hal_flash_ex.o"
+"section8_13.10.2025_delayusetimer\stm32f1xx_hal_exti.o"
+"section8_13.10.2025_delayusetimer\system_stm32f1xx.o"
+"section8_13.10.2025_delayusetimer\delay.o"
+--strict --scatter "Section8_13.10.2025_DelayUseTimer\Section8_13.10.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Section8_13.10.map" -o Section8_13.10.2025_DelayUseTimer\Section8_13.10.2025_DelayUseTimer

@@ -1,0 +1,24 @@
+--cpu Cortex-M3
+"section11_15.10.2025_aht10sensor\startup_stm32f103xb.o"
+"section11_15.10.2025_aht10sensor\main.o"
+"section11_15.10.2025_aht10sensor\stm32f1xx_it.o"
+"section11_15.10.2025_aht10sensor\stm32f1xx_hal_msp.o"
+"section11_15.10.2025_aht10sensor\stm32f1xx_hal_gpio_ex.o"
+"section11_15.10.2025_aht10sensor\stm32f1xx_hal_i2c.o"
+"section11_15.10.2025_aht10sensor\stm32f1xx_hal.o"
+"section11_15.10.2025_aht10sensor\stm32f1xx_hal_rcc.o"
+"section11_15.10.2025_aht10sensor\stm32f1xx_hal_rcc_ex.o"
+"section11_15.10.2025_aht10sensor\stm32f1xx_hal_gpio.o"
+"section11_15.10.2025_aht10sensor\stm32f1xx_hal_dma.o"
+"section11_15.10.2025_aht10sensor\stm32f1xx_hal_cortex.o"
+"section11_15.10.2025_aht10sensor\stm32f1xx_hal_pwr.o"
+"section11_15.10.2025_aht10sensor\stm32f1xx_hal_flash.o"
+"section11_15.10.2025_aht10sensor\stm32f1xx_hal_flash_ex.o"
+"section11_15.10.2025_aht10sensor\stm32f1xx_hal_exti.o"
+"section11_15.10.2025_aht10sensor\stm32f1xx_hal_tim.o"
+"section11_15.10.2025_aht10sensor\stm32f1xx_hal_tim_ex.o"
+"section11_15.10.2025_aht10sensor\system_stm32f1xx.o"
+--strict --scatter "Section11_15.10.2025_AHT10Sensor\Section11_15.10.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Section11_15.10.map" -o Section11_15.10.2025_AHT10Sensor\Section11_15.10.2025_AHT10Sensor

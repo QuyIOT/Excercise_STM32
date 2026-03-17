@@ -1,0 +1,23 @@
+--cpu Cortex-M3
+"section5_10.10.2025_pwmvsled\startup_stm32f103xb.o"
+"section5_10.10.2025_pwmvsled\main.o"
+"section5_10.10.2025_pwmvsled\stm32f1xx_it.o"
+"section5_10.10.2025_pwmvsled\stm32f1xx_hal_msp.o"
+"section5_10.10.2025_pwmvsled\stm32f1xx_hal_gpio_ex.o"
+"section5_10.10.2025_pwmvsled\stm32f1xx_hal_tim.o"
+"section5_10.10.2025_pwmvsled\stm32f1xx_hal_tim_ex.o"
+"section5_10.10.2025_pwmvsled\stm32f1xx_hal.o"
+"section5_10.10.2025_pwmvsled\stm32f1xx_hal_rcc.o"
+"section5_10.10.2025_pwmvsled\stm32f1xx_hal_rcc_ex.o"
+"section5_10.10.2025_pwmvsled\stm32f1xx_hal_gpio.o"
+"section5_10.10.2025_pwmvsled\stm32f1xx_hal_dma.o"
+"section5_10.10.2025_pwmvsled\stm32f1xx_hal_cortex.o"
+"section5_10.10.2025_pwmvsled\stm32f1xx_hal_pwr.o"
+"section5_10.10.2025_pwmvsled\stm32f1xx_hal_flash.o"
+"section5_10.10.2025_pwmvsled\stm32f1xx_hal_flash_ex.o"
+"section5_10.10.2025_pwmvsled\stm32f1xx_hal_exti.o"
+"section5_10.10.2025_pwmvsled\system_stm32f1xx.o"
+--strict --scatter "Section5_10.10.2025_PWMvsLed\Section5_10.10.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Section5_10.10.map" -o Section5_10.10.2025_PWMvsLed\Section5_10.10.2025_PWMvsLed

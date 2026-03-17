@@ -1,0 +1,27 @@
+--cpu Cortex-M3
+"test_max30102\startup_stm32f103xb.o"
+"test_max30102\main.o"
+"test_max30102\stm32f1xx_it.o"
+"test_max30102\stm32f1xx_hal_msp.o"
+"test_max30102\stm32f1xx_hal_gpio_ex.o"
+"test_max30102\stm32f1xx_hal_i2c.o"
+"test_max30102\stm32f1xx_hal.o"
+"test_max30102\stm32f1xx_hal_rcc.o"
+"test_max30102\stm32f1xx_hal_rcc_ex.o"
+"test_max30102\stm32f1xx_hal_gpio.o"
+"test_max30102\stm32f1xx_hal_dma.o"
+"test_max30102\stm32f1xx_hal_cortex.o"
+"test_max30102\stm32f1xx_hal_pwr.o"
+"test_max30102\stm32f1xx_hal_flash.o"
+"test_max30102\stm32f1xx_hal_flash_ex.o"
+"test_max30102\stm32f1xx_hal_exti.o"
+"test_max30102\stm32f1xx_hal_tim.o"
+"test_max30102\stm32f1xx_hal_tim_ex.o"
+"test_max30102\stm32f1xx_hal_uart.o"
+"test_max30102\system_stm32f1xx.o"
+"test_max30102\max30102_for_stm32_hal.o"
+"test_max30102\vital_signs.o"
+--strict --scatter "Test_Max30102\Test_Max30102.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Test_Max30102.map" -o Test_Max30102\Test_Max30102.axf
